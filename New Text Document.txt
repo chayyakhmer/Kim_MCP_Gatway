@@ -1,0 +1,1 @@
+npx -y mcp-proxy@6.4.0 --sse-port 1189 -- cmd /c ""C:\Users\Kim\.vscode\extensions\analysis-services.powerbi-modeling-mcp-0.4.0-win32-x64\server\powerbi-modeling-mcp.exe" --start"
